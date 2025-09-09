@@ -1,0 +1,19 @@
+# Archivos de Visual Studio
+.vs/
+*.vsidx
+*.user
+*.suo
+
+# Compilados
+bin/
+obj/
+
+# Archivos de configuración locales
+*.dbmdl
+*.dbproj.schemaview
+*.cache
+*.log
+
+# Publicaciones temporales
+*.publishsettings
+*.tmp
